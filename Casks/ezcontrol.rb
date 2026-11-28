@@ -1,6 +1,6 @@
 cask "ezcontrol" do
-    version "1.1.0"
-    sha256 "4b6d6e05adbfb0f7cade5e17c6cf245046b37e1ed6b48a2232bfc6260322acc9"
+    version "1.1.1"
+    sha256 "cd35ec46901007423a4cdde7fede963956c8eab532657bd8611773cbbfc0aee4"
     url "https://github.com/ricardoyang00/ezcontrol/releases/download/v#{version}/EZControl.dmg"
     name "EZControl"
     desc "Turn your phone into a trackpad and slide remote for your Mac"
